@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Medication Tracker",
+    "slug": "medication-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#4A90E2"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.medtracker.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs camera access to scan medication barcodes.",
+        "NSMicrophoneUsageDescription": "This app needs microphone access for voice commands."
+      }
+    },
+    "android": {
+      "package": "com.medtracker.app",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan medication barcodes."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#4A90E2"
+        }
+      ]
+    ]
+  }
+}
